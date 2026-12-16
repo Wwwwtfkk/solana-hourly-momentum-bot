@@ -1,6 +1,8 @@
 # Solana Hourly Momentum Bot
 
 [![make.fun · u-kestrel-forge-free-solana-hourly-51dd9972](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
+[![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/Wwwwtfkk/solana-hourly-momentum-bot/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
+[![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/Wwwwtfkk/solana-hourly-momentum-bot/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
 
 Paper-trading bot for make.fun's Free Solana Hourly Bars Sprint
 (72h net PnL on hourly bars, long-only, no real money).
